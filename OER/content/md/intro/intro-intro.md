@@ -1,11 +1,14 @@
-Welcome to this Open Educational Resource. In this course you will explore the concept of resilience, tackling it as a hidden curriculum shaping education, and how you might architect your own ‘good society’ to take back control of digital education.
+Welcome to this Open Educational Resource (OER). In this course you will explore the concept of resilience and how it is can be seen as a hidden curriculum reconfiguring the digital economy of digital education to one of rentiership – where institutions and/or learners subscribe to rather than define their means of education (Komljenovic, 2021, p. 324).
+
+You will consider resilience approaches that empower commercial interests, undermine digital sovereignty, and shift responsibility onto individuals.
+
+You will use open source software as a case study to build towards your preferred resilient future in digital education.
 
 ## Learning Outcomes
 
-> On completion of this OER, you will be able to:
+> **On completion of this OER, you will be able to:**
 >
-> - Explain the ‘good society’ in the context of futures methods
-> - Apply Levitas's three modes of utopia as method to analyse a digital educational context
-> - Identify and critically interrogate hidden curricula operating within digital education systems
-> - Architect an open-source ‘good society’ that shifts digital education resilience to a positive trajectory
-> - Evaluate an architected intervention, applying archaeological and ontological evaluation
+> - Explain the relevance of the hidden curriculum to digital education
+> - Analyse hidden curricula of resilience in digital education
+> - Propose an open source future that shifts digital education resilience to your preferred trajectory
+> - Critically evaluate that future against existing barriers in your context

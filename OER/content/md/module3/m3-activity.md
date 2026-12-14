@@ -1,37 +1,17 @@
-## Activity - A Good (Open Source) Society
+## Activity - An Open Source Future
 
-Look back at your module 2 activity output and architect an open source ‘good society’ to affect positive change. Consider what barriers exist that impede your desired future, and what guiding principles might help you break those down.
+Imagine an OSS-driven future that embeds your preferred hidden curriculum of resilience. You could look at your module 1 output for ideas on what issue to tackle.
 
-### Identify a Barrier
+- How far into the future are you looking (1/10/50 years)?
+- What shape does this imagined future take – what open source or open standard tools do you use or create?
+- What kind of resilience would this entail?
+- What present barriers exist that impede your desired future, and what changes would overcome those?
+- What (if any) of the EC’s guiding principles might help you break those down?
 
-List an immediate barrier preventing the architectural change you desire. Make a note of:
+### Expected Output
 
-- Type: Technical, institutional, cultural, policy…
-- Controller: Platform vendor, institution, government…
-- What would it take to overcome?
-
-### Intervention
-
-Propose a small intervention you could implement immediately, assuming near-unlimited local influence. You can choose to align with one of the European Commission’s six principles. Some examples:
-
-- (Think Open) Transition away from Microsoft 365 or Google productivity suites to open source alternatives.
-- (Transform/Contribute) Develop and launch a new open source Learning Technology Integration for your LMS that adds frequently requested functionality.
-
-### Stakeholders and Resources
-
-- Collaborators: Colleagues, student groups, unions, professional bodies…
-- Resources: Funding, policy support, infrastructure…
-
-### Reflect
-
-- Apply archaeological and ontological modes to evaluate your intervention.
-- Ask: How does your ‘good society’ shift the resilience of digital education?
+A paragraph or two about your open source hidden curriculum. When/where is it, what does it change, and how would you go about bringing it to life. What kind of resilience would it bring to your context?
 
 ### Share
 
-Share your open source intervention in the Padlet below, including:
-
-- Barrier
-- Intervention
-- Stakeholders and resources
-- Reflection
+Share your open source intervention in the Padlet below. If the embed does not work you can use the <a href="https://padlet.com/s0452814/a-good-open-source-society-s025k5rqfbd9szbm6ttt" target="_blank">direct link to the activity.</a>

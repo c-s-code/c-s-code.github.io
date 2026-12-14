@@ -1,8 +1,8 @@
-In this module, you will architect an intervention towards an open source ‘good society’ future. This will be a quick look into novel, optimistic, and open futures for digital education (Levitas, 2013, p. 226). It is not a concrete plan, nor even a proposal, but it should help you think of new ways to approach blockers on the road to your vision of resilience for digital education.
+In this module, open source software (OSS) is offered up as case study for a hidden curriculum intervention to redefine what resilience means to digital education. You will imagine how OSS approaches might be used as a vehicle for steering towards a preferred hidden curriculum of resilience.
 
 ## Learning Outcomes
 
 > **By the end of this module, you will be able to:**
 >
-> - Architect an open-source ‘good society’ that shifts digital education resilience to a positive trajectory
-> - Evaluate an architected intervention, applying archaeological and ontological evaluation
+> - Propose an open source future that shifts digital education resilience to your preferred trajectory
+> - Critically evaluate that future against existing barriers in your context

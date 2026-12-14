@@ -1,7 +1,10 @@
-## Reading for this Module
+## Further Reading
 
-Sian Bayne (2024) ‘Digital education utopia’, _Learning, Media and Technology_, 49(3), pp. 506–521. Available at: <a href="https://doi.org/10.1080/17439884.2023.2262382" target="_blank">https://doi.org/10.1080/17439884.2023.2262382</a>.
-This is an Open Access resource licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">CC BY NC ND 4.0</a>
+<a href="https://doi.org/10.1057/978-1-137-48691-2_10" target="_blank">Adams, C. (2017). Technology’s Hidden Curriculum and the New Digital Pharmakon. In J. Jagodzinski (Ed.), The Precarious Future of Education: Risk and Uncertainty in Ecology, Curriculum, Learning, and Technology (pp. 225–240). Palgrave Macmillan US.</a>
+**Summary:** The hidden curriculum in the context of digital education (Open Access article, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a>)
 
-**Please read pages 506 to 510.**
-Bayne uses Ruth Levitas’s 2013 ‘Utopia as Method’ book to demonstrate how utopian thinking operates as a methodological lens to interrogate the history, ontology, and future of a platformised digital education landscape.
+<a href="https://doi.org/10.1007/s40593-023-00342-5" target="_blank">Williamson, B. (2024). The Social life of AI in Education. International Journal of Artificial Intelligence in Education, 34(1), 97–104.</a>
+**Summary:** ‘Hyperscaler’ technology companies such as Google, Microsoft, and Amazon targeting market capture and datafication of education (Open Access article, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">CC BY-NC-ND 4.0</a>)
+
+<a href="https://doi.org/10.1080/01596306.2024.2408397" target="_blank">Komljenovic, J. et al. (2024). Digitalised higher education: Key developments, questions, and concerns. Discourse: Studies in the Cultural Politics of Education, 46(2), 276–292.</a>
+**Summary:** The challenges and risks posed by digitalisation of higher education, including power dynamics and market shifts (Open Access article, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a>)
