@@ -1,4 +1,4 @@
-Welcome to this Open Educational Resource (OER). In this course you will explore the concept of resilience and how it is can be seen as a hidden curriculum reconfiguring the digital economy of digital education to one of rentiership – where institutions and/or learners subscribe to rather than define their means of education (Komljenovic, 2021, p. 324).
+Welcome to this Open Educational Resource (OER). In this course you will explore the concept of resilience and how it can be viewed as a hidden curriculum acting to reconfigure digital education.
 
 You will consider resilience approaches that empower commercial interests, undermine digital sovereignty, and shift responsibility onto individuals.
 
